@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>html forms</title>
+</head>
+<body>
+    <h1>Registration student</h1>
+
+    <form action="action.php">
+
+        <div class="FirstName"> 
+            <div>
+                <label for="firstname">FirstName:</label>
+            </div>
+            <div>
+                <input type="text" name="firstname" id="firstname" placeholder="enter your firstName">
+            </div>
+
+        </div>
+        <br>
+        <div class="Lastname"> 
+            <div>
+                <label for="lastname">Lastname:</label>
+            </div>
+            <div>
+                <input type="text" name="lastname" id="lastname" placeholder="enter your Lastname">
+            </div>
+
+        </div>
+        <br>
+        <div class="Email"> 
+            <div>
+                 <label for="email">EMailAddress:</label>
+            </div>
+            <div>
+     <input type="email" name="email" id="email" placeholder="enter your Email">
+            </div>
+
+        </div>
+        
+        <br>
+        <div class="PhoneNumber"> 
+            <div><label for="Number">PhoneNumber:</label></div>
+            <div><input type="number" name="Number" id="Number" value="252"></div>
+
+        </div>
+        <br>
+        <div class="Password"> 
+            <div><label for="Password">Password:</label></div>
+            <div><input type="password" name="password" id="Password" placeholder="enter your password"></div>
+
+        </div>
+        <br>
+        <div class="Photo"> 
+            <div><label for="photo">ChooseFile:</label></div>
+            <div><input type="file" name="photo" id="photo" ></div>
+
+        </div>
+        <br>
+        <div class="Comment"> 
+            <div><label for="Comment">WhyComment:</label></div>
+            <div><textarea rows="10" cols="40" name="Comment" id="Comment" placeholder="Enter Comment"></textarea></div>
+
+        </div>
+        <br>
+         <br>
+        <div class="Courses"> 
+            <div><label for="course">Choose Course:</label></div>
+            <div><input type="checkbox" name="photo" id="course" >Mathematics</div>
+            <div><input type="checkbox" name="photo" id="course" >BioLogy</div>
+            <div><input type="checkbox" name="photo" id="course" >Chemistry</div>
+
+        </div>
+        <br>
+
+        <div class="shift">
+            <div><label for="shift">Choose shift</label></div>
+            <div><input type="radio" value="Morning" name="shift">Morning</div>
+            <div><input type="radio" value="afternoon" name="shift">Afternoon</div>
+            <div><input type="radio" value="evening" name="shift">evenig</div>
+        </div>
+
+        <div>
+            <div><label for="department">Choose your deparment</label></div>
+            <div>
+                <select>
+                    <option value="IT">IT</option>
+                    <option value="nursig">Nursing</option>
+                    <option value="civil">civil</option>
+                    <option value="account">accounting</option>
+                </select>
+            </div>
+        </div>
+
+        <div>
+            <button type="submit">save</button>
+            <button type="reset">reset</button>
+        </div>
+
+    </form>
+    
+</body>
+</html>
